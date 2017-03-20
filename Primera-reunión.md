@@ -8,10 +8,10 @@
 
 * Revisar Kafka.
 * Crear propuestas.
- * Parte Java.
- * Parte Web.
+  * Parte Java.
+  * Parte Web.
 * Añadir tabla propuestas a la base de datos.
 * Votar propuestas.
- * Parte Java.
- * Parte web.
+  * Parte Java.
+  * Parte web.
 
