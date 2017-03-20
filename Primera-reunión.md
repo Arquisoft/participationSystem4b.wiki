@@ -7,11 +7,13 @@
 ## Acuerdos aceptados.
 
 * Revisar Kafka.
-* Crear propuestas.
+* Crear propuestas. 
+  (Id, nombre, descripción, votos mínimos, valoración, estado)
   * Parte Java.
   * Parte Web.
-* Añadir tabla propuestas a la base de datos.
-* Votar propuestas.
+  * Crear tabla comentarios asociados a propuesta. (Id, comentario, propuestaId, usuarioId)
+* Añadir tabla propuestas a la base de datos. (Id, nombre, descripción, votos mínimos, valoración, estado)
+* Votar propuestas. (si valoración +1, no valoración -1)
   * Parte Java.
   * Parte web.
 * Iniciar sesión.
